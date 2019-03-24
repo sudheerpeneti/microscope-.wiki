@@ -2,7 +2,7 @@
 
 * [Home](https://github.com/sudheerpeneti/microscope-/wiki)
 
-* Beam spliters
+* [Beam spliters](https://github.com/sudheerpeneti/microscope-/beamsplitters)
 
 1. Beam splitters are semi transparent mirrors that reflect and transmit light over a range of wavelengths.
 2. A good beam splitter has a multilayer dielectric coating on a substrate that is slightly wedge-shaped to eliminate interference effects, and antireflection -coated on its back surface to minimise ghost images. 
