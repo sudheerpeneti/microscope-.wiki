@@ -7,4 +7,5 @@ Beam spliters
 5. Cube beam splitters are pairs of identical right angle prisms cemented together on their hypotenuse faces. Before cementing, a metal or dielectric semi reflecting layer is placed on one of the hypotenuse faces. 
 6. Antireflection-coated cube prisms have virtually no ghost image problems and are more rigid than plate type beamsplitters. 
 
+[[Images/Users/sudheerkumar/Desktop/Beamsplitter-1.png]]
 
