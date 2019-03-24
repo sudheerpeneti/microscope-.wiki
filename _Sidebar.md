@@ -1,3 +1,3 @@
 **Wiki**
 
-*[Home](https://github.com/sudheerpeneti/microscope-/wiki)
+* [Home](https://github.com/sudheerpeneti/microscope-/wiki)
