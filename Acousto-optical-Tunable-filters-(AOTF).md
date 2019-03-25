@@ -6,7 +6,7 @@ Laser confocal or advanced microscope systems use AOTF to provide
 * This provides a precise control of the intensity of the light entering the optical path.
 
 ## Application 2 : Selection of single or multiple excitation wavelengths 
-Selection of single or multiple excitation wavelengths of light for excitation is muckiest easier with an AOTF than with a filter wheel containing multiple excitation filters. 
+Selection of **single or multiple excitation wavelengths** of light for excitation is much easier with an AOTF than with a filter wheel containing multiple excitation filters. 
 * This is an important advantage when imaging multiple fluorochromes or sequentially.
 
 ## Application 3 : Specific selection of ROIs
