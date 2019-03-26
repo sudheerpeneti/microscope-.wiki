@@ -12,3 +12,22 @@ Selection of **single or multiple excitation wavelengths** of light for excitati
 ## Application 3 : Specific selection of ROIs
 An additional advantage of AOTF systems is that specific ROIs can be selected for Excitation while the remaining areas of the sample are not exposed to excitation photons. This is often important in samples that are sensitive to intense beams (living cells) since the regions of the specimen outside the area of excitation are not illuminated and the escape any damage. 
 * This application more commonly used in FRET and FRAP.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
